@@ -21,7 +21,7 @@
     "leaflet.markercluster": "^1.5.3",
     "mongoose": "^9.14.2",
     "next": "^16.5.3",
-    "next-auth": "^4.24.11",
+    "next-auth": "^4.24.15",
     "octokit": "^5.0.3",
     "pino": "^8.8.0",
     "pino-pretty": "^9.1.1",
