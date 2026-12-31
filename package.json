@@ -19,8 +19,8 @@
     "dotenv": "^16.0.3",
     "leaflet": "^1.9.3",
     "leaflet.markercluster": "^1.5.3",
-    "mongoose": "^6.13.6",
-    "next": "^15.5.31",
+    "mongoose": "^9.14.2",
+    "next": "^16.5.3",
     "next-auth": "^4.24.11",
     "octokit": "^5.0.3",
     "pino": "^8.8.0",
@@ -74,7 +74,7 @@
     "@storybook/addon-a11y": "^7.0.0-beta.38",
     "@storybook/addon-essentials": "^8.6.14",
     "@storybook/addons": "^7.0.0-beta.38",
-    "@storybook/nextjs": "^9.0.18",
+    "@storybook/nextjs": "^11.1.2",
     "@storybook/react": "^9.0.18",
     "@storybook/theming": "^7.0.0-beta.38",
     "@tomfreudenberg/next-auth-mock": "^0.5.6",
@@ -88,7 +88,7 @@
     "ncp": "^2.0.0",
     "postcss": "^8.4.21",
     "prettier": "^2.8.3",
-    "storybook": "^9.1.21"
+    "storybook": "^11.1.2"
   },
   "description": "LinkFree connect audiences to all of your content with just one link. It is an open-source alternative to [Linktree](https://linktr.ee/) implemented in JavaScript - It was initially created on a YouTube [live stream](https://www.youtube.com/watch?v=Jorl_vcp-Ew).",
   "repository": {
